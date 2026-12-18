@@ -1,0 +1,16 @@
+{
+  "name": "memoryai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MemoryAI - Full-Stack AI Customer Support Platform with Hindsight Long-Term Memory",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "db:migrate": "npm --prefix server run db:migrate",
+    "db:seed": "npm --prefix server run db:seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
